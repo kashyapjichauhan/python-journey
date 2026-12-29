@@ -1,3 +1,4 @@
+import sys
 def add(a, b):
     return a + b
 
@@ -11,10 +12,12 @@ def divide(a, b):
     return a / b
 
 
-
-num1 = float(input("Enter 1st Number: "))
+try:
+ num1 = float(input("Enter 1st Number: "))
+ num2 = float(input("Enter 2nd Number: "))
+except ValueError:
+    sys.exit('Enter number only')
 operator = input("Enter Operator(+,-,*,/): ")
-num2 = float(input("Enter 2nd Number: "))
 
 if operator == '+':
     print('Num1+Num2= ',add(num1,num2))

@@ -10,4 +10,6 @@ One line per study day — what I learned, what I built. Real work only.
 ## Tue 29 Dec 2026 — Day 10
 - Completed CS50P Lecture 2 — loops (`for`, `range`, indentation).
 - Wrote `loop.py`: star triangle using `for i in range(1, 5): print('*' * i)`.
-- Next: `table.py` (multiplication table) + `sum_100.py` (sum 1–100 with a loop).
+- Wrote `table.py`: sum 1–100 with a loop (prints 5050); multiplication-table code also written (commented out).
+- CS50P Lecture 3 — Exceptions: upgraded `cli.py` with `try/except ValueError` + `sys.exit` for non-number input. Tested 8 cases (add, subtract, multiply, divide, /0, bad input, invalid operator) — all pass.
+- Next: CS50P Lecture 4 — Libraries → `api.py` calling a free API with `requests`.
